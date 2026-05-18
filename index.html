@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Avaliação SENAI</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+@media print {
+  #btn-imprimir {
+    display: none;
+  }
+
+  body {
+    -webkit-print-color-adjust: exact;
+  }
+}
+</style>
+
+</head>
+<body>
+
+<div class="pagina">
+
+  <!-- CABEÇALHO -->
+  <div class="cabecalho">
+    <img src="./assets/img/senai1.png" class="logo">
+
+    <table>
+      <tr>
+        <td><strong>Data:</strong></td>
+        <td id="data"></td>
+        <td rowspan="6" class="desempenho">Desempenho</td>
+      </tr>
+      <tr>
+        <td><strong>Docente:</strong></td>
+        <td id="docente"></td>
+      </tr>
+      <tr>
+        <td><strong>Curso:</strong></td>
+        <td id="curso"></td>
+      </tr>
+      <tr>
+        <td><strong>Unidade Curricular:</strong></td>
+        <td id="unidade"></td>
+      </tr>
+      <tr>
+        <td><strong>Turma:</strong></td>
+        <td id="turma"></td>
+      </tr>
+      <tr>
+        <td><strong>Aluno:</strong></td>
+        <td>________________________________________</td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- TÍTULO -->
+  <div class="titulo" id="titulo"></div>
+
+  <!-- INSTRUÇÕES -->
+  <div class="instrucoes" id="descricao"></div>
+
+  <!-- QUESTÕES -->
+  <div id="questoes-container"></div>
+
+</div>
+
+<button id="btn-imprimir" onclick="window.print()">🖨️</button>
+
+<script src="dados.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
